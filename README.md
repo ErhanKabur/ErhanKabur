@@ -1,16 +1,40 @@
-## Hi there 👋
+👋 Merhaba, ben Erhan Kabur
 
-<!--
-**ErhanKabur/ErhanKabur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Yazılım geliştiricisiyim.  
+💻 C#, .NET ve masaüstü uygulamaları geliştiriyorum.  
+🚀 Backend, veritabanı yönetimi ve kullanıcı deneyimi odaklı projeler üzerinde çalışıyorum.  
+📚 Sürekli öğrenmeye ve kendimi geliştirmeye odaklıyım.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔥 Kullandığım Teknolojiler
+
+- C
+- C#
+- .NET Framework
+- WinForms
+- SQL Server
+- HTML
+- CSS
+- JavaScript
+
+---
+
+📌 Geliştirdiğim Projeler
+
+### 🎫 RTV - Otobüs Bileti Rezervasyon Sistemi
+C# WinForms ve SQL Server kullanılarak geliştirilmiş masaüstü rezervasyon uygulaması.  
+Kullanıcı kayıt/giriş sistemi, bilet listeleme, hesap yönetimi ve veritabanı entegrasyonu içerir.
+
+### 🌍 Altın Rotalar
+HTML, CSS ve JavaScript kullanılarak geliştirilmiş seyahat tanıtım web sitesi.
+
+### 🖥️ C ile Terminalde E-Ticaret Sistemi
+C dili kullanılarak terminal üzerinde çalışan temel e-ticaret sistemi uygulaması.
+
+---
+
+📫 Bana Ulaş
+
+📧 erhankabur@gmail.com  
+🔗 LinkedIn: https://linkedin.com/in/erhankabur  
